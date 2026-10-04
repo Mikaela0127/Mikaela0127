@@ -1,16 +1,19 @@
-## Hi there 👋
+# Mikaela Pan
 
-<!--
-**Mikaela0127/Mikaela0127** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer based in the UK.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[FileDrop](https://github.com/Mikaela0127/FileDrop)** — private file sharing
+with expiring links, live at [filedrop.mikaela79.com](https://filedrop.mikaela79.com).
+
+## Tools
+
+TypeScript · React · Next.js · Node.js · PostgreSQL · Prisma · Docker · Linux ·
+GitHub Actions · Vitest · Playwright
+
+## Elsewhere
+
+- Website: [mikaela79.com](https://mikaela79.com)
+<!-- - LinkedIn: https://www.linkedin.com/in/... -->
+<!-- - Email: ... -->
